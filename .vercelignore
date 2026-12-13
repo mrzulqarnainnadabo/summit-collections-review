@@ -1,0 +1,13 @@
+# Keep internal project notes, tests and source archives out of the public static deployment.
+.git
+.github
+.vercel
+docs
+design
+directions
+scripts
+tests
+AGENTS.md
+HANDOFF.md
+README.md
+*.zip

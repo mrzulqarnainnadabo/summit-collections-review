@@ -1,0 +1,352 @@
+{
+  "catalogueVersion": "2026-11-26-v2",
+  "status": "active-enquiry-catalogue",
+  "imageAspectRatio": "3:4",
+  "pricing": "founder-confirmed price for Yasmine; all other prices on enquiry",
+  "products": [
+    {
+      "id": "SC-001",
+      "label": "Yasmine",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "colour",
+      "source": [
+        "IMG_8391.heic"
+      ],
+      "assets": [
+        "/products/sc-001.webp"
+      ],
+      "notes": "Pink multi-colour embroidered abaya. Preserve embroidery density, lace scallops and beadwork.",
+      "name": "Yasmine",
+      "legacyMatch": "Pink embroidered border style; matches legacy Yasmine reference IMG_3987/IMG_3988",
+      "price": 480000,
+      "currency": "NGN",
+      "priceSource": "Founder-confirmed in project conversation on 13 December 2026",
+      "priceStatus": "founder-confirmed",
+      "priceNote": "Founder-confirmed price. Contact the store for sizing and availability.",
+      "nameSource": "legacy preview label matched by garment colour and distinctive detailing",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false
+    },
+    {
+      "id": "SC-002",
+      "label": "Mustard Noir",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "colour",
+      "source": [
+        "IMG_8811.heic"
+      ],
+      "assets": [
+        "/products/sc-002.webp"
+      ],
+      "notes": "Mustard/yellow abaya with black-and-gold textured panel and rhinestone details.",
+      "name": "Mustard Noir",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-003",
+      "label": "Sage Lace",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "neutral",
+      "source": [
+        "IMG_8888.heic"
+      ],
+      "crop": "left-garment",
+      "assets": [
+        "/products/sc-003.webp"
+      ],
+      "notes": "Sage/mint lace embroidered abaya. Split from shared source photograph.",
+      "imageFit": "contain",
+      "name": "Sage Lace",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-004",
+      "label": "Dusty Rose Lace",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "colour",
+      "source": [
+        "IMG_8888.heic"
+      ],
+      "crop": "right-garment",
+      "assets": [
+        "/products/sc-004.webp"
+      ],
+      "notes": "Dusty-pink lace embroidered abaya. Split from shared source photograph.",
+      "imageFit": "contain",
+      "name": "Dusty Rose Lace",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-005",
+      "label": "Teal Botanica",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "colour",
+      "source": [
+        "IMG_8807.heic"
+      ],
+      "assets": [
+        "/products/sc-005.webp"
+      ],
+      "notes": "Teal/mint abaya with floral-print sleeves and hijab.",
+      "name": "Teal Botanica",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-006",
+      "label": "Turquoise Bloom",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "colour",
+      "source": [
+        "IMG_8241.heic"
+      ],
+      "assets": [
+        "/products/sc-006.webp"
+      ],
+      "notes": "Turquoise abaya with purple/blue lace and beading.",
+      "name": "Turquoise Bloom",
+      "legacyMatch": "Turquoise base with purple/blue floral border and lace",
+      "nameSource": "legacy preview label matched by garment colour and distinctive detailing",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-007",
+      "label": "Midnight Cascade",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "dark",
+      "source": [
+        "IMG_8765.heic"
+      ],
+      "assets": [
+        "/products/sc-007.webp"
+      ],
+      "notes": "Black abaya with cascading silver, gold and white feather/leaf embroidery.",
+      "name": "Midnight Cascade",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-008",
+      "label": "Lilac Border",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "neutral",
+      "source": [
+        "IMG_8268.heic"
+      ],
+      "assets": [
+        "/products/sc-008.webp"
+      ],
+      "notes": "Beige/cream abaya with purple and gold lace.",
+      "name": "Lilac Border",
+      "legacyMatch": "Sand/beige base with lilac-purple border embroidery",
+      "nameSource": "legacy preview label matched by garment colour and distinctive detailing",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-009",
+      "label": "Monochrome Floral",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "dark",
+      "source": [
+        "IMG_8820.heic"
+      ],
+      "assets": [
+        "/products/sc-009.webp"
+      ],
+      "notes": "Black abaya with black-and-white floral print.",
+      "name": "Monochrome Floral",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-010",
+      "label": "Blue Lace",
+      "status": "confirmed-incomplete-photography",
+      "view": "back",
+      "tone": "colour",
+      "source": [
+        "IMG_8253.heic"
+      ],
+      "assets": [
+        "/products/sc-010.webp"
+      ],
+      "notes": "Mid-blue abaya. Back view only; obtain front view before presenting as a complete product gallery.",
+      "name": "Blue Lace",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-011",
+      "label": "Olive Bloom",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "colour",
+      "source": [
+        "IMG_8775.heic"
+      ],
+      "assets": [
+        "/products/sc-011.webp"
+      ],
+      "notes": "Olive abaya with navy and gold sequined floral embroidery.",
+      "name": "Olive Bloom",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-012",
+      "label": "Black Textures",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "dark",
+      "source": [
+        "IMG_8277.heic"
+      ],
+      "assets": [
+        "/products/sc-012.webp"
+      ],
+      "notes": "Black abaya with black-and-beige abstract lace pattern.",
+      "name": "Black Textures",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-013",
+      "label": "Terracotta Botanica",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "colour",
+      "source": [
+        "IMG_8830.heic"
+      ],
+      "assets": [
+        "/products/sc-013.webp"
+      ],
+      "notes": "Rust/terracotta abaya with multi-colour print.",
+      "name": "Terracotta Botanica",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-014",
+      "label": "Gilded Ivory",
+      "status": "confirmed",
+      "view": "front",
+      "tone": "neutral",
+      "source": [
+        "IMG_8783.heic"
+      ],
+      "assets": [
+        "/products/sc-014.webp"
+      ],
+      "notes": "Beige abaya with gold/bronze sequined floral appliqués.",
+      "name": "Gilded Ivory",
+      "nameSource": "temporary visual descriptor; not founder-approved official product name",
+      "imageFit": "contain",
+      "objectPosition": "center center",
+      "officialName": null,
+      "sizes": null,
+      "availability": null,
+      "verified": false,
+      "price": null
+    },
+    {
+      "id": "SC-015",
+      "label": "Unlisted provisional item",
+      "status": "provisional-unpublished",
+      "view": "back",
+      "tone": "colour",
+      "source": [
+        "IMG_8264.heic"
+      ],
+      "assets": [],
+      "notes": "Possible reverse of SC-004. Do not publish or count in collection until founder confirms whether it is a separate garment."
+    }
+  ],
+  "presentationNote": "Catalogue references identify each piece. Visual descriptors describe the photographs and are not presented as official product names. Sizes and availability are confirmed directly with the store."
+}
