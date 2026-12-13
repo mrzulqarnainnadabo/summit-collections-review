@@ -14,11 +14,11 @@ test('public SEO metadata, robots policy and sitemap are ready for launch', asyn
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'index,follow');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     'href',
-    'https://summit-collections-founder-review.vercel.app/'
+    'https://the-summit-collections.vercel.app/'
   );
   await expect(page.locator('meta[property="og:url"]')).toHaveAttribute(
     'content',
-    'https://summit-collections-founder-review.vercel.app/'
+    'https://the-summit-collections.vercel.app/'
   );
   const robots = await page.request.get(baseURL + '/robots.txt');
   expect(robots.ok()).toBe(true);
@@ -28,7 +28,7 @@ test('public SEO metadata, robots policy and sitemap are ready for launch', asyn
   expect(robotsText).toContain('/sitemap.xml');
   const sitemap = await page.request.get(baseURL + '/sitemap.xml');
   expect(sitemap.ok()).toBe(true);
-  expect(await sitemap.text()).toContain('https://summit-collections-founder-review.vercel.app/');
+  expect(await sitemap.text()).toContain('https://the-summit-collections.vercel.app/');
   const structuredData = await page.locator('script[type="application/ld+json"]').textContent();
   const organization = JSON.parse(structuredData);
   expect(organization['@type']).toBe('Organization');
