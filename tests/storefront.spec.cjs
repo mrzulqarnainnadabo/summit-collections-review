@@ -101,6 +101,9 @@ test('search and category filters update the collection', async ({ page }) => {
   await expect(page.locator('.product-card')).toHaveCount(3);
   await expect(page.locator('.product-card h3', { hasText: 'Catalogue 007' })).toBeVisible();
   await page.getByRole('button', { name: /All pieces/ }).click();
+  await page.getByRole('searchbox', { name: 'Search collection' }).fill('Catalogue 007');
+  await expect(page.locator('.product-card')).toHaveCount(1);
+  await expect(page.locator('.product-card h3')).toHaveText('Catalogue 007');
   await page.getByRole('searchbox', { name: 'Search collection' }).fill('Yasmine');
   await expect(page.locator('.product-card')).toHaveCount(1);
   await expect(page.locator('.product-card h3')).toHaveText('Catalogue 001');
