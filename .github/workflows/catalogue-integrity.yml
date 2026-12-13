@@ -6,6 +6,7 @@ on:
       - feat/founder-catalogue-foundation
       - feat/summit-flagship-v3
       - feat/summit-light-luxury-review
+      - feat/summit-ready-for-use
   pull_request:
     branches:
       - main
