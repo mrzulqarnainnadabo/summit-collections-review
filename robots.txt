@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://summit-collections-founder-review.vercel.app/sitemap.xml
+Sitemap: https://the-summit-collections.vercel.app/sitemap.xml
