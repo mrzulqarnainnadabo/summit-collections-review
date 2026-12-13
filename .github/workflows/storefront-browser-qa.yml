@@ -3,6 +3,7 @@ name: Storefront browser QA
 on:
   push:
     branches:
+      - main
       - feat/founder-catalogue-foundation
       - feat/summit-flagship-v3
       - feat/summit-light-luxury-review
