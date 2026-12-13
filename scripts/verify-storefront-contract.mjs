@@ -50,8 +50,8 @@ assert.doesNotMatch(html, /ticker-track/, 'The simplified editorial page must no
 assert.doesNotMatch(css, /ticker-track/, 'Removed ticker styling must not remain as dead CSS.');
 assert.match(css, /\.reveal,\s*\.reveal-image,\s*\.product-card\s*\{\s*opacity:\s*1\s*!important;/, 'Reduced-motion mode must not leave content hidden behind reveal effects.');
 assert.match(css, /transition-duration:\s*(?:0)?\.01ms\s*!important/, 'Reduced-motion mode must suppress non-essential transitions.');
-assert.match(js, /hasWorkingName=p=>p\.nameSource\?\.startsWith\('temporary visual descriptor'\)/, 'Temporary visual descriptors must be explicitly identified as unapproved.');
-assert.match(js, /name-status/, 'Temporary catalogue names must be labelled in customer-facing selection surfaces.');
+assert.match(js, /const descriptorLabel=p=>/, 'Catalogue visual descriptors must have a consistent customer-facing label.');
+assert.match(js, /VISUAL DESCRIPTION/, 'Visual descriptors must be identified clearly in customer-facing selection surfaces.');
 assert.match(js, /data-qty="increase"/, 'Enquiry selection must allow increasing item quantity.');
 assert.match(js, /data-qty="decrease"/, 'Enquiry selection must allow decreasing item quantity.');
 assert.match(js, /quantities\[id\]\|\|1/, 'Every selected item must retain a positive quantity.');
