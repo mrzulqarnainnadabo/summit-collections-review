@@ -260,3 +260,131 @@ body{background:var(--paper);color:var(--ink)}
 
 /* Preserve the official logo's native colour and internal detail on dark surfaces. */
 .brand img,.footer-brand img{filter:none;background:#eeeae1;border-radius:50%;padding:2px}
+
+
+/* SUMMIT LIGHT LUXURY — editorial palette and component reskin */
+:root{
+ --ink:#29241f;--paper:#faf8f3;--white:#fffdf9;--stone:#ede5d9;--sand:#d4c2a8;
+ --muted:#756b60;--line:rgba(41,36,31,.15);--accent:#765c43;--wine:#65434a;
+ color-scheme:light;
+}
+html,body{background:var(--paper);color:var(--ink)}
+body{color-scheme:light}
+.announcement{background:#e9dfd2;color:#65513e}
+.announcement a,.announcement span{color:#65513e}
+.site-header{background:rgba(250,248,243,.94);border-color:var(--line);backdrop-filter:blur(14px)}
+.brand span,.desktop-nav a,.header-contact,.bag-trigger{color:var(--ink)}
+.brand img,.footer-brand img{filter:none!important;background:transparent!important;border-radius:0!important;padding:0!important}
+.bag-trigger b{border-color:#9a8064;color:var(--ink)}
+.menu-trigger{border-color:var(--line)}
+.menu-trigger span{background:var(--ink)}
+.hero{background:#f1ebe2;color:var(--ink)}
+.hero .eyebrow,.story .eyebrow,.collection .eyebrow,.visit .eyebrow{color:#765c43}
+.eyebrow-rule{background:#a98b69}
+.hero-title{color:#29241f}
+.hero-title em{color:#765c43;font-style:italic}
+.hero-description{color:#62594f}
+.button-light{background:#765c43;color:#fffdf9;border-color:#765c43}
+.button-light:hover{background:#65434a;color:#fffdf9;border-color:#65434a}
+.button-dark{background:#29241f;color:#fffdf9}
+.button-dark:hover{background:#65434a}
+.button-outline{border-color:#9c846a;color:#654d38}
+.button-outline:hover{background:#765c43;color:#fffdf9}
+.hero-foot{border-color:#d4c7b7;color:#756b60}
+.hero-stage{min-height:430px}
+.hero-image,.hero-image-main,.hero-image-detail{background:#e8dfd3}
+.hero-image img{object-fit:contain;object-position:center center}
+.hero-image-detail{border-color:#f1ebe2}
+.hero-image-index{color:#65594d}
+.hero-image-index i{color:#765c43}
+.hero-vertical{color:#765c43}
+.story{background:#faf8f3;color:#29241f}
+.story-heading h2,.collection-head h2,.service-copy h2,.visit-copy h2{color:#29241f}
+.story-copy p,.collection-intro,.service-copy>p:not(.eyebrow),.visit-copy>p:not(.eyebrow){color:#655d54}
+.story-note{color:#82766a!important}
+.quiet-link{color:#29241f;border-color:#9c8061}
+.quiet-link span{color:#765c43}
+.story-image img{background:#eee5da;object-fit:contain;object-position:center}
+.lookbook{background:#f4efe7;color:#29241f}
+.lookbook-head{color:#765c43}
+.lookbook-track img{background:#e9e0d5;object-fit:contain}
+.lookbook-track figcaption{color:#6c6258}
+.collection{background:#eee7dd;color:#29241f}
+.heading-period{color:#765c43}
+.collection-intro{color:#655d54}
+.collection-tools{border-color:#cfc3b5}
+.filters button{color:#6e6459}
+.filters button.active{color:#29241f;border-color:#765c43}
+.filters sup,.search>span{color:#765c43}
+.search{border-color:#bcae9d}
+.search input{color:#29241f}
+.search input::placeholder{color:#887d71}
+.filter-note{color:#766b60}
+.product-visual{background:#e6ddd1}
+.product-visual img{background:#e6ddd1;object-fit:contain}
+.product-number{color:#fff;text-shadow:0 1px 8px #000}
+.view-flag{background:#faf8f3;color:#29241f}
+.product-meta{border-color:#d2c6b8}
+.product-meta h3,.product-price{color:#29241f}
+.product-meta p{color:#71665b}
+.product-price-note,.name-status{color:#765c43}
+.product-arrow{color:#765c43}
+.empty-state p{color:#655d54}
+.empty-state p:first-child{color:#29241f}
+.empty-browse{border-color:#765c43;color:#654d38}
+.collection-end{border-color:#cfc3b5;color:#756b60}
+.service{background:#eee5d9;color:#29241f}
+.service-image{background:#e5d9ca}
+.service-image img{object-fit:contain;background:#e5d9ca}
+.service-image>span{color:#fff;text-shadow:0 1px 8px #000}
+.service-copy{background:#eee5d9}
+.service-copy .eyebrow,.service-copy .eyebrow-rule{color:#765c43;background-color:#a98b69}
+.service-copy h2,.service-copy h2 em{color:#29241f}
+.service-copy>p:not(.eyebrow){color:#655d54}
+.service-index{color:#806f5d}
+.visit{background:#faf8f3;color:#29241f}
+.visit-copy h2{color:#29241f}
+.visit-copy>p:not(.eyebrow){color:#655d54}
+.visit-mark{color:#765c43}
+.visit-mark b{color:#65434a}
+.site-footer{background:#e9dfd2;color:#29241f}
+.footer-brand span,.footer-top p,.footer-links a,.footer-bottom a{color:#29241f}
+.footer-brand img{filter:none!important}
+.footer-top p em{color:#765c43}
+.footer-links a:hover,.footer-bottom a:hover{color:#65434a}
+.footer-bottom{border-color:#cfc2b3;color:#71665b}
+.scrim{background:rgba(41,36,31,.42)}
+.selection-drawer{background:#faf8f3;color:#29241f;border-left:1px solid #d9cdbf}
+.drawer-head{border-color:#ded4c8}
+.drawer-head h2,.bag-line h4{color:#29241f}
+.drawer-head button{color:#29241f;border-color:#cfc3b5}
+.bag-line{border-color:#ded4c8}
+.bag-line img{background:#eee5da}
+.bag-line small,.drawer-bottom>p,.drawer-bottom label{color:#6b6157}
+.bag-line .name-status{color:#765c43}
+.bag-line [data-remove]{color:#765c43}
+.quantity-control button{color:#29241f;border-color:#cfc3b5}
+.drawer-bottom{border-color:#ded4c8}
+.drawer-bottom input,.dialog-copy label input{background:#fffdf9;color:#29241f;border-color:#cfc3b5}
+.drawer-bottom input::placeholder,.dialog-copy label input::placeholder{color:#887d71}
+.drawer-bottom .button:disabled{opacity:.55}
+.product-dialog{background:#faf8f3;color:#29241f;border:1px solid #d9cdbf}
+.product-dialog::backdrop{background:rgba(41,36,31,.48)}
+.product-dialog .dialog-image{background:#eee5da}
+.dialog-close{background:#faf8f3;color:#29241f;border-color:#cfc3b5}
+.dialog-copy h2,.dialog-copy .detail-price{color:#29241f}
+.dialog-copy>p:not(.eyebrow),.dialog-copy .price-note,.dialog-copy label{color:#6b6157}
+.dialog-copy .size-note{border-color:#ded4c8;color:#51483f}
+:where(a,button,input,[tabindex]):focus-visible{outline:2px solid #765c43;outline-offset:4px}
+.mobile-nav{background:#faf8f3;border-color:#ded4c8}
+.mobile-nav a{color:#29241f;border-color:#ded4c8}
+.mobile-nav a:last-child,.mobile-nav a span{color:#765c43}
+@media(max-width:760px){
+ .site-header{background:rgba(250,248,243,.97)}
+ .hero{background:#f1ebe2}
+ .lookbook-track{scrollbar-color:#b8a58f transparent}
+ .selection-drawer,.product-dialog{background:#faf8f3}
+}
+@media(prefers-reduced-motion:reduce){
+ .reveal,.reveal-image,.product-card{transition:none!important}
+}
