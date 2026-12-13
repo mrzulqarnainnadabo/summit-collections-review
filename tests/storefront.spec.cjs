@@ -10,6 +10,31 @@ const widths = [
   { name: 'desktop-1440', width: 1440, height: 1000 },
 ];
 
+test('public SEO metadata, robots policy and sitemap are ready for launch', async ({ page }) => {
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'index,follow');
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+    'href',
+    'https://summit-collections-founder-review.vercel.app/'
+  );
+  await expect(page.locator('meta[property="og:url"]')).toHaveAttribute(
+    'content',
+    'https://summit-collections-founder-review.vercel.app/'
+  );
+  const robots = await page.request.get(baseURL + '/robots.txt');
+  expect(robots.ok()).toBe(true);
+  const robotsText = await robots.text();
+  expect(robotsText).toContain('Allow: /');
+  expect(robotsText).not.toContain('Disallow: /');
+  expect(robotsText).toContain('/sitemap.xml');
+  const sitemap = await page.request.get(baseURL + '/sitemap.xml');
+  expect(sitemap.ok()).toBe(true);
+  expect(await sitemap.text()).toContain('https://summit-collections-founder-review.vercel.app/');
+  const structuredData = await page.locator('script[type="application/ld+json"]').textContent();
+  const organization = JSON.parse(structuredData);
+  expect(organization['@type']).toBe('Organization');
+  expect(organization.telephone).toBe('+2347082812850');
+});
+
 test.beforeEach(async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto(baseURL, { waitUntil: 'networkidle' });
