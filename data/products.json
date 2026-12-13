@@ -1,8 +1,8 @@
 {
   "catalogueVersion": "2026-11-26-v2",
-  "status": "provisional-review-catalogue",
+  "status": "active-enquiry-catalogue",
   "imageAspectRatio": "3:4",
-  "pricing": "mixed: legacy-confirmed price for Yasmine; all other prices on enquiry",
+  "pricing": "founder-confirmed price for Yasmine; all other prices on enquiry",
   "products": [
     {
       "id": "SC-001",
@@ -21,9 +21,9 @@
       "legacyMatch": "Pink embroidered border style; matches legacy Yasmine reference IMG_3987/IMG_3988",
       "price": 480000,
       "currency": "NGN",
-      "priceSource": "Legacy project notes; previously confirmed by founder",
-      "priceStatus": "legacy-confirmed",
-      "priceNote": "Confirm current price with founder before checkout; this is the last recorded legacy price.",
+      "priceSource": "Founder-confirmed in project conversation on 13 December 2026",
+      "priceStatus": "founder-confirmed",
+      "priceNote": "Founder-confirmed price. Contact the store for sizing and availability.",
       "nameSource": "legacy preview label matched by garment colour and distinctive detailing",
       "imageFit": "contain",
       "objectPosition": "center center",
@@ -348,5 +348,5 @@
       "notes": "Possible reverse of SC-004. Do not publish or count in collection until founder confirms whether it is a separate garment."
     }
   ],
-  "presentationNote": "Catalogue references are customer-facing identifiers until official product names and commercial details are confirmed by the founder. Visual tone groupings are provisional."
+  "presentationNote": "Catalogue references identify each piece. Visual descriptors describe the photographs and are not presented as official product names. Sizes and availability are confirmed directly with the store."
 }
