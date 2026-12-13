@@ -31,8 +31,9 @@ for (const product of published) {
 const yasmine = products.find((product) => product.id === 'SC-001');
 assert.equal(yasmine?.name, 'Yasmine');
 assert.equal(yasmine?.price, 480000);
-assert.equal(yasmine?.priceStatus, 'legacy-confirmed');
-assert.ok(yasmine.priceNote?.toLowerCase().includes('confirm'), 'Legacy price must carry a reconfirmation note.');
+assert.equal(yasmine?.priceStatus, 'founder-confirmed');
+assert.ok(yasmine.priceNote?.includes('Founder-confirmed price'), 'Founder-confirmed Yasmine price must be clearly labelled.');
+assert.match(yasmine.priceSource || '', /13 December 2026/, 'Yasmine price provenance must record the founder confirmation date.');
 
 const blueLace = products.find((product) => product.id === 'SC-010');
 assert.equal(blueLace?.view, 'back', 'SC-010 must remain explicitly back-view-only.');
