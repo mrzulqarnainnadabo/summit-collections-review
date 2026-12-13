@@ -74,22 +74,22 @@ test('all published catalogue photographs load from the repository', async ({ pa
   );
 });
 
-test('provisional catalogue entries and unapproved names are disclosed correctly', async ({ page }) => {
+test('catalogue references and visual descriptors are presented clearly', async ({ page }) => {
   await expect(page.locator('.product-card')).toHaveCount(14);
   await expect(page.locator('.product-card[data-id="SC-015"]')).toHaveCount(0);
   const backView = page.locator('.product-card').filter({ has: page.locator('[data-id="SC-010"]') });
   await expect(backView).toContainText('BACK VIEW');
   await expect(backView).toContainText('Back view only');
-  await expect(page.locator('.product-card').filter({ hasText: 'Yasmine' })).toContainText('AWAITING FOUNDER CONFIRMATION');
-  await expect(page.locator('.product-card').filter({ hasText: 'Turquoise Bloom' })).toContainText('AWAITING FOUNDER CONFIRMATION');
-  await expect(page.locator('.product-card').filter({ hasText: 'Lilac Border' })).toContainText('AWAITING FOUNDER CONFIRMATION');
-  await expect(page.locator('.product-card').filter({ hasText: 'Sage Lace' })).toContainText('AWAITING FOUNDER CONFIRMATION');
-  await expect(page.locator('.product-card').filter({ hasText: 'Gilded Ivory' })).toContainText('AWAITING FOUNDER CONFIRMATION');
+  await expect(page.locator('.product-card').filter({ hasText: 'Yasmine' })).toContainText('Visual');
+  await expect(page.locator('.product-card').filter({ hasText: 'Turquoise Bloom' })).toContainText('Visual');
+  await expect(page.locator('.product-card').filter({ hasText: 'Lilac Border' })).toContainText('Visual');
+  await expect(page.locator('.product-card').filter({ hasText: 'Sage Lace' })).toContainText('Visual');
+  await expect(page.locator('.product-card').filter({ hasText: 'Gilded Ivory' })).toContainText('Visual');
   await page.locator('.product-visual[data-id="SC-003"]').click();
-  await expect(page.locator('#detailView')).toContainText('Visual reference · Sage Lace');
+  await expect(page.locator('#detailView')).toContainText('Visual description · Sage Lace');
   await page.locator('#add').click();
   await expect(page.locator('#drawer')).toBeVisible();
-  await expect(page.locator('#items')).toContainText('FOUNDER CONFIRMATION PENDING');
+  await expect(page.locator('#items')).toContainText('VISUAL DESCRIPTION');
   await expect(page.locator('#items')).toContainText('Catalogue 003');
   await page.locator('#bagClose').click();
   await expect(page.locator('#detailView')).toContainText('Front view');
@@ -127,6 +127,8 @@ test('product details, enquiry selection and quantity controls work', async ({ p
   await expect(page.locator('#detail')).toBeVisible();
   await expect(page.locator('#detailTitle')).toHaveText('Catalogue 001');
   await expect(page.locator('#detailPrice')).toContainText('480,000');
+  await expect(page.locator('#detailPriceNote')).toContainText('Founder-confirmed price');
+  await expect(page.locator('#detailPriceNote')).not.toContainText('reconfirm');
   await page.locator('#size').fill('Size 56');
   await page.locator('#add').click();
   await expect(page.locator('#drawer')).toBeVisible();
@@ -157,7 +159,7 @@ test('WhatsApp enquiry opens with selected item and customer details', async ({ 
   expect(url).toContain('wa.me/2347082812850');
   const message = decodeURIComponent(url.split('?text=')[1]);
   expect(message).toContain('SC-002 — Catalogue 002');
-  expect(message).toContain('[REFERENCE LABEL: Mustard Noir; NAME NOT FOUNDER-APPROVED]');
+  expect(message).toContain('[VISUAL DESCRIPTION: Mustard Noir]');
   expect(message).toContain('Test Customer');
   expect(message).toContain('Abuja');
 });
